@@ -3,21 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vikram Kedar</title>
+<title>Page not found | Vikram Kedar</title>
+<meta name="description" content="The Pink Party Covenant, by Vikram Kedar.">
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://vikramkedar.com/">
-<meta property="og:title" content="Vikram Kedar">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://vikramkedar.com/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Vikram Kedar">
 <meta name="theme-color" content="#ff69b4">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3Crect width='1' height='1' fill='%23ff69b4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff69b4'/%3E%3Ccircle cx='10' cy='10' r='4' fill='%23fff'/%3E%3C/svg%3E">
 <style>
-:root{--pink:#ff69b4;--dot:#fff}
-html,body{margin:0;min-height:100%;background:var(--pink)}
-body::before{content:"";position:fixed;top:14px;left:14px;width:4px;height:4px;border-radius:50%;background:var(--dot);opacity:.75}
+@font-face{font-family:Bodoni;src:url(/fonts/bodoni-moda-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"VK Times";src:url(/fonts/vk-times-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"VK Times";src:url(/fonts/vk-times-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--pink:#ff69b4;--navy:#0b1f4b;--white:#fff;--gold:#ffd84d;--display:Bodoni,"Bodoni 72",Didot,serif;--text:"Times New Roman","VK Times",Times,serif;--pad:clamp(24px,7vw,112px);--num:clamp(52px,13vw,190px)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--pink);-webkit-text-size-adjust:100%}
+body{background:var(--pink);color:var(--navy);font:400 clamp(1.19rem,1.05rem + .5vw,1.45rem)/1.5 var(--text);overflow-wrap:break-word}
+body::before{content:"";position:fixed;z-index:2;top:14px;left:14px;width:4px;height:4px;border-radius:50%;background:var(--white);box-shadow:0 0 0 2px var(--pink)}
+@supports (animation-timeline:scroll()){body::before{animation:dot linear both;animation-timeline:scroll(root)}}
+@keyframes dot{3%{width:10px;height:10px;left:11px;top:14px}to{width:10px;height:10px;left:11px;top:calc(100vh - 28px)}}
+h1,h2,h3,.leap,.band,.n,.semper,.h{font-family:var(--display);font-weight:700;text-wrap:balance}
+p{max-width:34em;text-wrap:pretty}
+p+p{margin-top:1em}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:2px}
+a:hover{background:var(--navy);color:var(--pink)}
+a:focus-visible{outline:3px solid var(--navy);outline-offset:4px}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:72px var(--pad) clamp(32px,6vh,72px)}
+h1{font-size:clamp(4.4rem,21.5vw,23rem);line-height:.82;letter-spacing:-.035em;margin-left:-.03em;font-weight:800}
+.hero p{font-size:clamp(1.35rem,1rem + 1.7vw,2.4rem);line-height:1.25;max-width:24em;margin-top:1.1em}
+.hero a{font-weight:700}
+.open{padding:clamp(72px,14vh,160px) var(--pad);background:var(--white)}
+.pledge{font-size:clamp(1.3rem,1rem + 1.4vw,2.1rem);line-height:1.35;max-width:26em}
+.flag{display:block;width:min(100%,620px);margin:clamp(40px,7vh,72px) 0}
+.open h2{font-size:clamp(2.7rem,8vw,7rem);line-height:.95;letter-spacing:-.025em;margin-bottom:.35em}
+.pre{padding:clamp(72px,13vh,150px) var(--pad) 0 calc(var(--pad) + var(--num))}
+.pre h2{font-size:clamp(2.3rem,5.6vw,4.8rem);line-height:1;letter-spacing:-.02em;margin-bottom:.5em}
+.pre h3{font-size:clamp(1.7rem,3.2vw,2.7rem);line-height:1.1;margin:1.8em 0 .5em}
+.leap{font-size:clamp(2.1rem,5.4vw,4.9rem);line-height:1.04;letter-spacing:-.02em;max-width:13em;color:var(--white);margin:.75em 0;text-shadow:none}
+p.leap{color:var(--navy)}
+p.leap+p{margin-top:0}
+ol{list-style:none;padding:0 var(--pad)}
+li{display:grid;grid-template-columns:var(--num) minmax(0,1fr);padding-top:clamp(56px,10vh,110px);scroll-margin-top:0}
+.n{font-size:clamp(1.9rem,6.4vw,5.6rem);line-height:.86;letter-spacing:-.04em;color:var(--white)}
+li h3{font-size:clamp(1.55rem,3.3vw,2.9rem);line-height:1.12;letter-spacing:-.01em;max-width:19em}
+li h3+p{margin-top:.8em}
+.art{display:block;width:min(100%,440px);margin-top:clamp(28px,5vh,48px)}
+.art.sm{width:min(70%,300px)}
+.art .h{font-weight:800}
+.band{background:var(--navy);color:var(--pink);margin-top:clamp(88px,16vh,180px);padding:clamp(72px,15vh,170px) var(--pad)}
+.band p{max-width:none;font-size:clamp(2.1rem,5.8vw,7.4rem);line-height:1.04;letter-spacing:-.025em}
+.semper{font-size:clamp(3.4rem,13vw,13rem);line-height:.9;letter-spacing:-.03em;padding:clamp(96px,20vh,220px) var(--pad) clamp(72px,12vh,140px)}
+footer{background:var(--navy);color:var(--white);padding:clamp(48px,8vh,88px) var(--pad);display:flex;flex-wrap:wrap;gap:1.4em 3.5em;font-size:1.1rem}
+footer p+p{margin:0}
+footer a:hover{background:var(--pink);color:var(--navy)}
+footer a:focus-visible{outline-color:var(--pink)}
+@media (max-width:560px){.pre{padding-left:var(--pad)}li{grid-template-columns:minmax(0,1fr);row-gap:14px}.n{font-size:3.2rem}}
+@media print{body::before{display:none}.hero{min-height:0}}
 </style>
 </head>
-<body></body>
+<body>
+<main class="hero"><h1>Vikram<br>Kedar</h1><p>There is no page at this address. <a href="/">Go to the home page</a></p></main>
+</body>
 </html>
